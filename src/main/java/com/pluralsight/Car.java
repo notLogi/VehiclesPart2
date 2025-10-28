@@ -3,6 +3,11 @@ package com.pluralsight;
 public class Car extends Vehicles{
     private int numberOfDoors;
 
+    public Car(String model, String color, int topSpeed, int fuelCapacity, int numberOfPassengers, int cargoCapacity, int numberOfDoors) {
+        super(model, color, topSpeed, fuelCapacity, numberOfPassengers, cargoCapacity);
+        this.numberOfDoors = numberOfDoors;
+    }
+
     public int getNumberOfDoors(){
         return numberOfDoors;
     }
@@ -12,10 +17,10 @@ public class Car extends Vehicles{
     }
 
     public void openTrunk(){
-
+        System.out.println("Opening trunk");
     }
 
     public void closeTrunk(){
-
+        System.out.println("Closing trunk");
     }
 }

@@ -1,6 +1,11 @@
 package com.pluralsight;
 
 public class SemiTruck extends Vehicles{
+    public SemiTruck(String model, String color, int topSpeed, int fuelCapacity, int numberOfPassengers, int cargoCapacity, int numberOfTrailers) {
+        super(model, color, topSpeed, fuelCapacity, numberOfPassengers, cargoCapacity);
+        this.numberOfTrailers = numberOfTrailers;
+    }
+
     private int numberOfTrailers;
 
     public int getNumberOfTrailers(){
@@ -12,10 +17,10 @@ public class SemiTruck extends Vehicles{
     }
 
     public void loadCargo(){
-
+        System.out.println("Loaded cargo");
     }
 
     public void unloadCargo(){
-
+        System.out.println("Unloaded cargo");
     }
 }
